@@ -1,7 +1,7 @@
 # Users
-### user_id int
-### username text
-### email text
+### user_id int unique
+### username text unique
+### email text unique
 ### age int
 ### weight double
 ### height double
