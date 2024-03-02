@@ -6,7 +6,9 @@
 ### weight double
 ### height double
 ### password text
-### is_auth bool (не участвует при регистрации пользователя)
+### is_auth bool (по дефолту стоит false)
+
+
 
 Регистрация будет состоять из двух этапов
 1. Параметры самого пользователя, такие как: age, weight, height
